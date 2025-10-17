@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VCS — History</title>
+  <style>
+    :root { --ink:#111; --muted:#555; --bg:#fff; --pill:#eef2ff; }
+    * { box-sizing:border-box }
+    body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    header { border-bottom:1px solid #eee; }
+    .wrap { max-width:860px; margin:auto; padding:20px; }
+    nav a { display:inline-block; margin:0 8px 8px 0; padding:6px 10px; border-radius:999px; text-decoration:none; color:var(--ink); background:var(--pill); }
+    nav a.active { background:#dbeafe; font-weight:600; }
+    h1 { margin:.3em 0 .2em }
+    .timeline { margin:20px 0; padding-left:0; list-style:none; }
+    .timeline li { padding:10px 0; border-bottom:1px dashed #e5e7eb; }
+    .year { font-weight:700; display:inline-block; width:4.5rem; }
+    footer { margin-top:40px; padding:16px 0; color:var(--muted); border-top:1px solid #eee; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home / Overview</a>
+        <a class="active" href="history.html">VCS History</a>
+        <a href="trends.html">Modern Trends</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Key milestones in VCS history</h1>
+    <ul class="timeline">
+      <li><span class="year">1972</span> SCCS — early change tracking.</li>
+      <li><span class="year">1982</span> RCS — deltas and per-file versioning.</li>
+      <li><span class="year">1986</span> CVS — client–server collaboration, no atomic commits.</li>
+      <li><span class="year">2000</span> Subversion — centralized repo with atomic commits.</li>
+      <li><span class="year">2005</span> Git & Mercurial — distributed model, fast branching/merging.</li>
+      <li><span class="year">2008</span> GitHub — collaboration platform (PRs, issues).</li>
+      <li><span class="year">2010s</span> Broad migration to Git; DVCS becomes the default.</li>
+      <li><span class="year">2017+</span> GitOps, CI/CD by default, cloud-native workflows.</li>
+      <li><span class="year">2020s</span> AI-assisted reviews and change management.</li>
+    </ul>
+
+    <section>
+      <h2>Centralized vs. Distributed</h2>
+      <p>CVCS: a single “official” server and a simpler model. DVCS: full clones on developer machines, offline work, first-class branching/merging.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">Mini-site on VCS • © 2025</footer>
+</body>
+</html>

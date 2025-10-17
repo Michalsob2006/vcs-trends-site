@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VCS — Modern Trends</title>
+  <style>
+    :root { --ink:#111; --muted:#555; --bg:#fff; --pill:#eef2ff; }
+    * { box-sizing:border-box }
+    body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    header { border-bottom:1px solid #eee; }
+    .wrap { max-width:860px; margin:auto; padding:20px; }
+    nav a { display:inline-block; margin:0 8px 8px 0; padding:6px 10px; border-radius:999px; text-decoration:none; color:var(--ink); background:var(--pill); }
+    nav a.active { background:#dbeafe; font-weight:600; }
+    h1 { margin:.3em 0 .2em }
+    section + section { margin-top:20px }
+    ul { margin-top:.5em }
+    footer { margin-top:40px; padding:16px 0; color:var(--muted); border-top:1px solid #eee; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home / Overview</a>
+        <a href="history.html">VCS History</a>
+        <a class="active" href="trends.html">Modern Trends</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Modern practices and ecosystem trends</h1>
+
+    <section>
+      <h2>GitOps</h2>
+      <ul>
+        <li>Git as the single source of truth for infra and config.</li>
+        <li>Changes via Pull Requests → automated reconciliation (e.g., Argo CD / Flux).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>CI/CD</h2>
+      <ul>
+        <li>Every commit triggers builds/tests; merging to main can deploy automatically.</li>
+        <li>Easy rollbacks using versions/commits.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Cloud platforms</h2>
+      <ul>
+        <li>GitHub / GitLab / Bitbucket: PR/MR, issues, built-in CI, integrations.</li>
+        <li>Access control and a rich ecosystem around repositories.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>AI for reviews and code management</h2>
+      <ul>
+        <li>Automated review bots, quality and security hints.</li>
+        <li>Commit message/changelog suggestions; insights from repository history.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">Mini-site on VCS • © 2025</footer>
+</body>
+</html>
